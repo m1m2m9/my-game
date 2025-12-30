@@ -1,0 +1,6 @@
+playerId=cb0061522a398519149a9876ce8cb006
+createdAt=2025-12-30T16:10:05+00:00
+updatedAt=2025-12-30T17:34:29+00:00
+best=20
+bank=35
+nick=m1m2m9
